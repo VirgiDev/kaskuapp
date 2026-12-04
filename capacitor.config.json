@@ -1,0 +1,6 @@
+{
+  "appId": "com.kasku.app",
+  "appName": "Kasku",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
